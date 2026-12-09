@@ -1,0 +1,21 @@
+{
+ "tripo_tris": 1926892,
+ "tripo_verts": 999693,
+ "welded_verts": 36414,
+ "final_tris": 60000,
+ "final_verts": 29842,
+ "body_bones": 19,
+ "hang_dropped_not_brass": 101,
+ "lantern_side": "R",
+ "hang_verts": {
+  "R": 3873,
+  "L": 2202
+ },
+ "chain_bones": {
+  "R": 6,
+  "L": 7
+ },
+ "final_bones": 32,
+ "build_s_before_bake": 66.7,
+ "build_s": 69.3
+}

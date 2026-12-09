@@ -1,0 +1,22 @@
+{
+ "tripo_tris": 1932936,
+ "tripo_verts": 1001196,
+ "tripo_bones": 0,
+ "actions": {},
+ "welded_verts": 34854,
+ "final_tris": 59999,
+ "final_verts": 29887,
+ "rig": "claude",
+ "body_bones": 19,
+ "red_verts": 1893,
+ "bone_neck": "neck",
+ "bone_chest": "chest",
+ "bone_hips": "hips",
+ "scarf_tail_verts": [
+  206,
+  324
+ ],
+ "scarf_bones": 8,
+ "final_bones": 27,
+ "build_s": 54.1
+}

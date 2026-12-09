@@ -1,0 +1,9 @@
+*.blend
+*.blend1
+*.glb
+*.mp4
+*.log
+render/
+frames/
+music/
+__pycache__/
