@@ -23,4 +23,5 @@ You are building a rigged, animated game character from a single sentence the us
 - Never open the Blender window. Background runs only, one script per step, logs to files.
 - Real numbers only. If a step failed and you redid it, say so in `prompt.md`.
 - Tripo auto-rig can sit in the queue for a long time. Our own `autorig.py` is the default.
-- Tripo often returns a T-pose even when asked for an A-pose. `autorig.py` handles both.
+- Tripo often returns a T-pose even when asked for an A-pose, and sometimes an asymmetric pose (one arm out, a weapon in the other hand). `autorig.py` handles A and T; for asymmetric poses start from `examples/ember-knight/src/knight_rig.py`.
+- A weapon goes on its own rigid bone in the hand (see the ember knight). Normalise weights to 1 at the end of `build.py`.

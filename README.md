@@ -8,6 +8,7 @@ Every script here is the one that made the characters in `examples/`, with the r
 |---|---|---|---|---|
 | [ashen ronin](examples/ashen-ronin/prompt.md) | 1,932,936 triangles | 59,999 | 27 | crimson scarf, 2 tails on springs |
 | [plague alchemist](examples/plague-alchemist/prompt.md) | 1,926,892 triangles | 60,000 | 32 | brass chain on the floor + lantern on a chain |
+| [ember knight](examples/ember-knight/prompt.md) | 1,970,892 triangles | 59,999 | 56 | blue cloak, 6 chains on verlet with wind + a glowing greatsword on its own bone |
 
 ## You need
 
@@ -44,7 +45,7 @@ BLENDER=/path/to/blender bash examples/plague-alchemist/run.sh
 |---|---|
 | `raw_prep.py` | raw Tripo mesh in clay for the before / after shot |
 | `build.py` | weld, decimate to 60k before skinning, rig, find the moving parts by colour, bone chains, bake verlet physics |
-| `autorig.py` | skeleton from the mesh proportions, skin weights, idle and attack keys |
+| `autorig.py` / `knight_rig.py` | skeleton from the mesh proportions, skin weights, idle and attack keys (`knight_rig.py` handles a one-arm-out pose with a sword) |
 | `render.py` | EEVEE 1280x720 shots: turntable, x-ray with bones, attack, hero |
 | `make.py` | ~25 s 16:9 cut with music |
 
@@ -55,5 +56,12 @@ BLENDER=/path/to/blender bash examples/plague-alchemist/run.sh
 - The character faced the wrong way, so the arms bent backwards. Render one still from each side before you key anything.
 - The forearm went through the belly in the attack pose. Check elbows in the frames.
 - Coat tatters near the hand got picked up as chain. The colour filter (brass or glass, at least 35% of the piece) fixed it.
+- Tripo put the knight's sword in the wrong hand and one arm straight out. `knight_rig.py` finds the head, fist and blade from the mesh instead of assuming a pose.
+- The cloak and the back of the thighs came out of Tripo as one layer, so a hard swing still stretches it a little. You only see it from behind.
+- 1,954 cloak vertices had weights that didn't add up to 1. [blender-skills](https://github.com/EL4CTEO/blender-skills) `rig_check` caught it in 2 seconds.
+
+## What we tested and didn't keep
+
+On the knight we tried Tripo's own rig with text-to-motion and Wiggle 2 on the cloak. Results and why we kept our own scripts are in [examples/ember-knight/prompt.md](examples/ember-knight/prompt.md).
 
 MIT license.

@@ -1,0 +1,20 @@
+{
+ "tripo_tris": 1970892,
+ "tripo_verts": 1029072,
+ "welded_verts": 44244,
+ "final_tris": 59999,
+ "final_verts": 29398,
+ "blue_verts": 5685,
+ "hot_verts": 1779,
+ "body_bones": 20,
+ "sword_verts": 1965,
+ "guard_z": 0.625,
+ "cloak_grown_verts": 1738,
+ "skirt_blended": 3868,
+ "weights_normalised": 6164,
+ "cloak_verts": 5589,
+ "cloak_bones": 36,
+ "final_bones": 56,
+ "build_s_before_bake": 46.3,
+ "build_s": 50.5
+}
