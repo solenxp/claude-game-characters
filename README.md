@@ -19,8 +19,8 @@ Every script here is the one that made the characters in `examples/`, with the r
 ## Run it
 
 ```
-git clone <this repo>
-cd <this repo>
+git clone https://github.com/solenxp/claude-game-characters
+cd claude-game-characters
 claude
 ```
 
