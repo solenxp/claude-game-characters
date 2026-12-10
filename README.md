@@ -10,12 +10,33 @@ Every script here is the one that made the characters in `examples/`, with the r
 | [plague alchemist](examples/plague-alchemist/prompt.md) | 1,926,892 triangles | 60,000 | 32 | brass chain on the floor + lantern on a chain |
 | [ember knight](examples/ember-knight/prompt.md) | 1,970,892 triangles | 59,999 | 56 | blue cloak, 6 chains on verlet with wind + a glowing greatsword on its own bone |
 
+## Play them
+
+**https://solenxp.github.io/claude-game-characters/**
+
+All three in a small three.js arena: WASD to walk, Space or click to attack, 1 / 2 / 3 to switch, drag to turn the camera. On a phone: stick on the left, HIT on the right. Each character is one `.glb` of 1 to 1.4 MB with three clips: idle, walk, attack. The scarf, the chains and the cloak still move, because their physics is baked into the bones.
+
+How the game files were made (`web/`):
+
+| file | job |
+|---|---|
+| `patch_walk.py` | adds a walk clip (4 cycles of 32 frames) to each example's keys, so the cloth sim runs on the walk too |
+| `export_web.py` | samples every bone's final pose per frame (physics included), drops the empties and constraints, keys plain bone motion, textures to 1024, Draco, one .glb |
+
+```
+blender -b knight.blend -P web/export_web.py -- knight.glb relax swing   # the .blend that build.py saved
+```
+
+The game itself is `docs/` (plain three.js from a CDN, no build step).
+
 ## You need
 
 - Claude Code
 - Tripo Studio account with the Tripo Studio MCP connected to Claude Code
 - Blender 4.2 or newer (we run 5.3)
 - ffmpeg and Python with Pillow (only for the final video cut)
+
+- Add `walk` to your keys first (see `web/patch_walk.py`), or the walk clip will be missing.
 
 ## Run it
 
