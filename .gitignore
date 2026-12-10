@@ -7,3 +7,4 @@ render/
 frames/
 music/
 __pycache__/
+!docs/models/*.glb
