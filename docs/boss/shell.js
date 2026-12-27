@@ -1,7 +1,7 @@
 // Poke the Boss: one boss at a time, the others sleep. Written by Claude (Opus 5.6).
 const NAMES=['toad','oni','king'], $=s=>document.querySelector(s), el=Object.fromEntries(NAMES.map(n=>[n,$('#s-'+n)])), tab=Object.fromEntries(NAMES.map(n=>[n,$(`nav a[href="#${n}"]`)])), Q=new URLSearchParams(location.search);
 // the post that opens the page: its number once it is out; while empty, any @Solenxp post will do
-const POST='';
+const POST='2137283823591174456';
 const fits=t=>{const m=/(?:x|twitter)\.com\/(\w+)(?:\/web)?\/status(?:es)?\/(\d{5,20})/i.exec(t); return !!m&&(POST?m[2]===POST:m[1].toLowerCase()==='solenxp');};
 const shut=()=>document.body.classList.contains('shut');
 let AC,gain,on=true; const live={}, wait={}; let now=null, sleep=0, lock=0;
