@@ -8,3 +8,4 @@ frames/
 music/
 __pycache__/
 !docs/models/*.glb
+!docs/boss/**/*.glb

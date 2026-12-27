@@ -29,6 +29,12 @@ blender -b knight.blend -P web/export_web.py -- knight.glb relax swing   # the .
 
 The game itself is `docs/` (plain three.js from a CDN, no build step).
 
+## Poke the Boss
+
+**https://solenxp.github.io/claude-game-characters/boss/**
+
+Three newer bosses on one page, in `docs/boss/`. Poke the sumo toad and his belly ripples. The oni follows your cursor with four katanas and cuts where you click. Type a 2027 promise for the puppet king and his nose grows off the screen. The page opens with the link to [the post on X](https://x.com/Solenxp). Plain three.js, no build step.
+
 ## You need
 
 - Claude Code
